@@ -1,0 +1,641 @@
+{
+  "products": [
+    {
+      "id": "20241201120000-food-001",
+      "name": "Свежие яблоки Голден",
+      "price": 189,
+      "category": "food",
+      "description": "Сладкие хрустящие яблоки высшего сорта",
+      "image": "https://images.unsplash.com/photo-1568702846914-96b305d2aaeb?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241125143000-electronics-001",
+      "name": "Смартфон Samsung Galaxy",
+      "price": 34999,
+      "category": "electronics",
+      "description": "Флагманский смартфон с камерой 108 Мп",
+      "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241120100000-clothes-001",
+      "name": "Футболка хлопковая белая",
+      "price": 1299,
+      "category": "clothes",
+      "description": "100% хлопок, универсальный базовый предмет гардероба",
+      "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241202093000-food-002",
+      "name": "Бананы спелые",
+      "price": 129,
+      "category": "food",
+      "description": "Свежие бананы из Эквадора, идеальной спелости",
+      "image": "https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241128150000-electronics-002",
+      "name": "Ноутбук HP Pavilion",
+      "price": 54999,
+      "category": "electronics",
+      "description": "Мощный ноутбук для работы и игр",
+      "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241122110000-clothes-002",
+      "name": "Джинсы классические синие",
+      "price": 3499,
+      "category": "clothes",
+      "description": "Классические джинсы прямого кроя из денима",
+      "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241203140000-food-003",
+      "name": "Апельсины марокканские",
+      "price": 219,
+      "category": "food",
+      "description": "Сочные апельсины с насыщенным вкусом",
+      "image": "https://images.unsplash.com/photo-1547514701-42782101795e?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241130113000-electronics-003",
+      "name": "Наушники Sony WH-1000XM4",
+      "price": 19999,
+      "category": "electronics",
+      "description": "Беспроводные наушники с шумоподавлением",
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241204110000-food-004",
+      "name": "Клубника свежая",
+      "price": 349,
+      "category": "food",
+      "description": "Сладкая клубника от местных фермеров",
+      "image": "https://images.unsplash.com/photo-1464454709131-ffd692591ee5?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241126120000-clothes-004",
+      "name": "Куртка джинсовая",
+      "price": 4299,
+      "category": "clothes",
+      "description": "Стильная джинсовая куртка для прохладной погоды",
+      "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241205080000-food-005",
+      "name": "Морковь молодая",
+      "price": 89,
+      "category": "food",
+      "description": "Свежая хрустящая морковь, богатая витаминами",
+      "image": "https://images.unsplash.com/photo-1445282768818-728615cc910a?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241201100000-electronics-005",
+      "name": "Планшет iPad Air",
+      "price": 44999,
+      "category": "electronics",
+      "description": "Мощный планшет для творчества и работы",
+      "image": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241127140000-clothes-005",
+      "name": "Платье летнее",
+      "price": 2899,
+      "category": "clothes",
+      "description": "Легкое летнее платье из натурального хлопка",
+      "image": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=400&h=300&fit=crop"
+    },
+
+    {
+      "id": "20241130200000-electronics-006",
+      "name": "Игровая консоль PlayStation 5",
+      "price": 59999,
+      "category": "electronics",
+      "description": "Новейшая игровая консоль от Sony",
+      "image": "https://images.unsplash.com/photo-1606813907291-d86efa9b94db?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241128120000-clothes-006",
+      "name": "Рубашка офисная",
+      "price": 1899,
+      "category": "clothes",
+      "description": "Классическая рубашка для делового стиля",
+      "image": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241202150000-electronics-007",
+      "name": "Фотоаппарат Canon EOS R6",
+      "price": 149999,
+      "category": "electronics",
+      "description": "Профессиональная беззеркальная камера",
+      "image": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241208100000-food-008",
+      "name": "Картофель молодой",
+      "price": 99,
+      "category": "food",
+      "description": "Молодой картофель для варки и жарки",
+      "image": "https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241203120000-electronics-008",
+      "name": "Монитор Dell 27 дюймов",
+      "price": 23999,
+      "category": "electronics",
+      "description": "4K монитор с цветопередачей 100% sRGB",
+      "image": "https://images.unsplash.com/photo-1586210579191-33b45e38fa2c?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241130140000-clothes-008",
+      "name": "Юбка миди",
+      "price": 2199,
+      "category": "clothes",
+      "description": "Элегантная юбка миди для офиса и вечера",
+      "image": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241209110000-food-009",
+      "name": "Лук репчатый",
+      "price": 79,
+      "category": "food",
+      "description": "Золотистый лук для приготовления блюд",
+      "image": "https://images.unsplash.com/photo-1587049633312-d628ae50a8ae?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241204160000-electronics-009",
+      "name": "Клавиатура механическая",
+      "price": 8999,
+      "category": "electronics",
+      "description": "Игровая механическая клавиатура с RGB подсветкой",
+      "image": "https://images.unsplash.com/photo-1541140532154-b024d705b90a?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241201120000-clothes-009",
+      "name": "Брюки классические",
+      "price": 2799,
+      "category": "clothes",
+      "description": "Классические брюки для делового гардероба",
+      "image": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241210140000-food-010",
+      "name": "Чеснок свежий",
+      "price": 199,
+      "category": "food",
+      "description": "Ароматный чеснок для придания вкуса блюдам",
+      "image": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241205100000-electronics-010",
+      "name": "Мышь беспроводная Logitech",
+      "price": 4999,
+      "category": "electronics",
+      "description": "Эргономичная беспроводная мышь для работы и игр",
+      "image": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241202160000-clothes-010",
+      "name": "Кофта вязаная",
+      "price": 3199,
+      "category": "clothes",
+      "description": "Теплая вязаная кофта для холодных дней",
+      "image": "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241211120000-food-011",
+      "name": "Помидоры черри",
+      "price": 299,
+      "category": "food",
+      "description": "Сладкие помидоры черри для салатов и закусок",
+      "image": "https://images.unsplash.com/photo-1592924357228-91a4daadcfea?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241203160000-clothes-011",
+      "name": "Пальто зимнее",
+      "price": 8999,
+      "category": "clothes",
+      "description": "Теплое зимнее пальто с утеплителем",
+      "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241207120000-electronics-012",
+      "name": "Ноутбук MacBook Pro",
+      "price": 129999,
+      "category": "electronics",
+      "description": "Профессиональный ноутбук для творческих задач",
+      "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241204180000-clothes-012",
+      "name": "Свитшот с капюшоном",
+      "price": 2499,
+      "category": "clothes",
+      "description": "Удобный свитшот для повседневной носки",
+      "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=400&h=300&fit=crop"
+    },
+
+    {
+      "id": "20241208140000-electronics-013",
+      "name": "Портативная колонка JBL",
+      "price": 7999,
+      "category": "electronics",
+      "description": "Мощная портативная колонка с чистым звуком",
+      "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241205120000-clothes-013",
+      "name": "Кроссовки спортивные",
+      "price": 4599,
+      "category": "clothes",
+      "description": "Удобные кроссовки для тренировок и повседневной носки",
+      "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241214160000-food-014",
+      "name": "Капуста белокочанная",
+      "price": 69,
+      "category": "food",
+      "description": "Свежая капуста для салатов и горячих блюд",
+      "image": "https://images.unsplash.com/photo-1582515073490-39981397c445?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241209100000-electronics-014",
+      "name": "Электронная книга Kindle",
+      "price": 8999,
+      "category": "electronics",
+      "description": "Читалка с подсветкой и защитой от бликов",
+      "image": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241206140000-clothes-014",
+      "name": "Пиджак деловой",
+      "price": 5999,
+      "category": "clothes",
+      "description": "Классический деловой пиджак для офиса",
+      "image": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241215130000-food-015",
+      "name": "Груши Конференц",
+      "price": 239,
+      "category": "food",
+      "description": "Сладкие сочные груши с нежной мякотью",
+      "image": "https://images.unsplash.com/photo-1607522370275-f14206abe5d3?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241210120000-electronics-015",
+      "name": "Игровая мышь Razer",
+      "price": 6999,
+      "category": "electronics",
+      "description": "Высокоточная игровая мышь с программируемыми кнопками",
+      "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=400&h=300&fit=crop"
+    },
+
+    {
+      "id": "20241216100000-food-016",
+      "name": "Лимоны свежие",
+      "price": 179,
+      "category": "food",
+      "description": "Ароматные лимоны с тонкой кожурой",
+      "image": "https://images.unsplash.com/photo-1547514701-42782101795e?w=400&h=300&fit=crop"
+    },
+
+    {
+      "id": "20241208120000-clothes-016",
+      "name": "Толстовка с принтом",
+      "price": 3299,
+      "category": "clothes",
+      "description": "Модная толстовка с уникальным дизайном",
+      "image": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241209140000-clothes-017",
+      "name": "Плащ дождевик",
+      "price": 3799,
+      "category": "clothes",
+      "description": "Стильный плащ для дождливой погоды",
+      "image": "https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241218120000-food-018",
+      "name": "Авокадо Хасс",
+      "price": 199,
+      "category": "food",
+      "description": "Спелые авокадо для тостов и салатов",
+      "image": "https://images.unsplash.com/photo-1523049673857-eb18f1d7b578?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241213140000-electronics-018",
+      "name": "Планшет Samsung Galaxy Tab",
+      "price": 27999,
+      "category": "electronics",
+      "description": "Универсальный планшет для работы и развлечений",
+      "image": "https://images.unsplash.com/photo-1561154464-82e9adf32764?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241210160000-clothes-018",
+      "name": "Бомбер куртка",
+      "price": 4199,
+      "category": "clothes",
+      "description": "Стильная куртка-бомбер для городского стиля",
+      "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241219100000-food-019",
+      "name": "Шпинат свежий",
+      "price": 129,
+      "category": "food",
+      "description": "Полезный шпинат для салатов и смузи",
+      "image": "https://images.unsplash.com/photo-1576045057995-568f588f82fb?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241214120000-electronics-019",
+      "name": "Фитнес-браслет Xiaomi",
+      "price": 2999,
+      "category": "electronics",
+      "description": "Трекер активности с мониторингом сна",
+      "image": "https://images.unsplash.com/photo-1575311373937-040b8e1fd5b6?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241211160000-clothes-019",
+      "name": "Кардиган вязаный",
+      "price": 2899,
+      "category": "clothes",
+      "description": "Уютный кардиган для создания многослойного образа",
+      "image": "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241220140000-food-020",
+      "name": "Грибы шампиньоны",
+      "price": 219,
+      "category": "food",
+      "description": "Свежие грибы для жарки и запекания",
+      "image": "https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241215160000-electronics-020",
+      "name": "Игровой монитор",
+      "price": 34999,
+      "category": "electronics",
+      "description": "Монитор с частотой 144 Гц для игр",
+      "image": "https://images.unsplash.com/photo-1586210579191-33b45e38fa2c?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241212180000-clothes-020",
+      "name": "Жилет утепленный",
+      "price": 5399,
+      "category": "clothes",
+      "description": "Теплый жилет для межсезонья",
+      "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241213160000-clothes-021",
+      "name": "Блузка шелковая",
+      "price": 3899,
+      "category": "clothes",
+      "description": "Элегантная блузка из натурального шелка",
+      "image": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241217140000-electronics-022",
+      "name": "Портативный проектор",
+      "price": 18999,
+      "category": "electronics",
+      "description": "Компактный проектор для домашнего кинотеатра",
+      "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=300&fit=crop"
+    },
+
+    {
+      "id": "20241223120000-food-023",
+      "name": "Салат Айсберг",
+      "price": 139,
+      "category": "food",
+      "description": "Хрустящий салат для свежих блюд",
+      "image": "https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241218160000-electronics-023",
+      "name": "Игровая клавиатура",
+      "price": 12999,
+      "category": "electronics",
+      "description": "Механическая клавиатура с подсветкой",
+      "image": "https://images.unsplash.com/photo-1541140532154-b024d705b90a?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241215180000-clothes-023",
+      "name": "Платье вечернее",
+      "price": 7999,
+      "category": "clothes",
+      "description": "Элегантное вечернее платье для особых случаев",
+      "image": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241224100000-food-024",
+      "name": "Брокколи замороженная",
+      "price": 189,
+      "category": "food",
+      "description": "Полезная брокколи быстрой заморозки",
+      "image": "https://images.unsplash.com/photo-1459411552884-841db9b3cc2a?w=400&h=300&fit=crop"
+    },
+
+    {
+      "id": "20241216180000-clothes-024",
+      "name": "Ветровка легкая",
+      "price": 3199,
+      "category": "clothes",
+      "description": "Ветрозащитная куртка для весны и осени",
+      "image": "https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241225140000-food-025",
+      "name": "Мандарины марокканские",
+      "price": 249,
+      "category": "food",
+      "description": "Сладкие мандарины к новогодним праздникам",
+      "image": "https://images.unsplash.com/photo-1547514701-42782101795e?w=400&h=300&fit=crop"
+    },
+
+    {
+      "id": "20241217180000-clothes-025",
+      "name": "Комбинезон летний",
+      "price": 4599,
+      "category": "clothes",
+      "description": "Стильный комбинезон для жарких дней",
+      "image": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=400&h=300&fit=crop"
+    },
+
+    {
+      "id": "20241221120000-electronics-026",
+      "name": "Игровая приставка Nintendo Switch",
+      "price": 27999,
+      "category": "electronics",
+      "description": "Гибридная консоль для игр дома и в пути",
+      "image": "https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241218180000-clothes-026",
+      "name": "Парка зимняя",
+      "price": 11999,
+      "category": "clothes",
+      "description": "Теплая парка для суровых зим",
+      "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400&h=300&fit=crop"
+    },
+
+    {
+      "id": "20241222120000-electronics-027",
+      "name": "Электросамокат Xiaomi",
+      "price": 29999,
+      "category": "electronics",
+      "description": "Городской электросамокат для комфортных поездок",
+      "image": "https://images.unsplash.com/photo-1571068316344-75bc76f77890?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241219180000-clothes-027",
+      "name": "Жилет спортивный",
+      "price": 1999,
+      "category": "clothes",
+      "description": "Легкий жилет для активного отдыха",
+      "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400&h=300&fit=crop"
+    },
+
+    {
+      "id": "20241223140000-electronics-028",
+      "name": "Фитнес-трекер Garmin",
+      "price": 15999,
+      "category": "electronics",
+      "description": "Профессиональный трекер для спорта",
+      "image": "https://images.unsplash.com/photo-1575311373937-040b8e1fd5b6?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241220180000-clothes-028",
+      "name": "Юбка-карандаш",
+      "price": 2699,
+      "category": "clothes",
+      "description": "Классическая юбка-карандаш для офиса",
+      "image": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241229120000-food-029",
+      "name": "Репа молодая",
+      "price": 89,
+      "category": "food",
+      "description": "Сладкая репа для приготовления блюд",
+      "image": "https://images.unsplash.com/photo-1582515073490-39981397c445?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241224160000-electronics-029",
+      "name": "Дрон с камерой",
+      "price": 45999,
+      "category": "electronics",
+      "description": "Квадрокоптер с 4K камерой для съемки",
+      "image": "https://images.unsplash.com/photo-1507582020474-9a35b7d455d9?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241221180000-clothes-029",
+      "name": "Костюм спортивный",
+      "price": 5899,
+      "category": "clothes",
+      "description": "Комфортный спортивный костюм для тренировок",
+      "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241222180000-clothes-030",
+      "name": "Платье-рубашка",
+      "price": 3399,
+      "category": "clothes",
+      "description": "Универсальное платье-рубашка для любого случая",
+      "image": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=400&h=300&fit=crop"
+    },
+
+
+    {
+      "id": "20241223180000-clothes-031",
+      "name": "Куртка кожаная",
+      "price": 14999,
+      "category": "clothes",
+      "description": "Стильная кожаная куртка для смелого образа",
+      "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400&h=300&fit=crop"
+    },
+
+    {
+      "id": "20241224180000-clothes-032",
+      "name": "Боди с длинным рукавом",
+      "price": 1799,
+      "category": "clothes",
+      "description": "Удобное боди для повседневной носки",
+      "image": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20250102140000-food-033",
+      "name": "Малина свежая",
+      "price": 599,
+      "category": "food",
+      "description": "Ароматная малина для десертов",
+      "image": "https://images.unsplash.com/photo-1464454709131-ffd692591ee5?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241228120000-electronics-033",
+      "name": "VR очки Oculus",
+      "price": 39999,
+      "category": "electronics",
+      "description": "Очки виртуальной реальности для игр",
+      "image": "https://images.unsplash.com/photo-1593113598332-cd288d649433?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241225180000-clothes-033",
+      "name": "Косуха джинсовая",
+      "price": 6999,
+      "category": "clothes",
+      "description": "Стильная косуха в рок-стиле",
+      "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20250103110000-food-034",
+      "name": "Ежевика лесная",
+      "price": 459,
+      "category": "food",
+      "description": "Свежая ежевика с насыщенным вкусом",
+      "image": "https://images.unsplash.com/photo-1464454709131-ffd692591ee5?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241229140000-electronics-034",
+      "name": "Умные весы",
+      "price": 4999,
+      "category": "electronics",
+      "description": "Весы с анализом состава тела",
+      "image": "https://images.unsplash.com/photo-1576675466969-38eeae4b41f6?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241226180000-clothes-034",
+      "name": "Комплект белья",
+      "price": 3899,
+      "category": "clothes",
+      "description": "Набор нижнего белья из хлопка",
+      "image": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20250104160000-food-035",
+      "name": "Клюква свежая",
+      "price": 299,
+      "category": "food",
+      "description": "Кислая клюква для морсов и выпечки",
+      "image": "https://images.unsplash.com/photo-1464454709131-ffd692591ee5?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241230120000-electronics-035",
+      "name": "Электронная записная книжка",
+      "price": 12999,
+      "category": "electronics",
+      "description": "Устройство для заметок с электронными чернилами",
+      "image": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=400&h=300&fit=crop"
+    },
+    {
+      "id": "20241227180000-clothes-035",
+      "name": "Костюм домашний",
+      "price": 2499,
+      "category": "clothes",
+      "description": "Уютный домашний костюм для отдыха",
+      "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=400&h=300&fit=crop"
+    }
+  ]
+}
